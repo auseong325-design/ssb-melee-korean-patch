@@ -1,0 +1,23 @@
+Noto Sans CJK KR Regular and Bold, Version 2.004
+© 2014-2021 Adobe (http://www.adobe.com/).
+SIL Open Font License 1.1; see NotoSans-OFL.txt.
+
+Noto Serif CJK KR Bold and SemiBold, Version 2.003
+© 2017-2024 Adobe (http://www.adobe.com/).
+SIL Open Font License 1.1; see NotoSerif-OFL.txt.
+
+NanumMyeongjo ExtraBold, Version 2.032
+Copyright © 2010 NHN Corporation. All rights reserved. Font designed by FONTRIX.
+SIL Open Font License 1.1; see NanumMyeongjo-OFL.txt for Reserved Font Names.
+
+Black Han Sans, Version 1.001
+Copyright 2015 The Black Han Sans Project Authors (https://github.com/zesstype/Black-Han-Sans)
+SIL Open Font License 1.1; see BlackHanSans-OFL.txt.
+
+These notices apply to the corresponding font software, including any
+redistributed derived bitmap glyph libraries, not to the original game.
+Do not use the original authors' names to imply endorsement of the patch.
+Any redistributed modified font software remains under OFL 1.1. Respect
+Reserved Font Names and preserve these notices. Original unmodified fonts
+may retain their original names. Fixed word/phrase artwork is distinguished
+from reusable font software in THIRD_PARTY_NOTICES.md.
